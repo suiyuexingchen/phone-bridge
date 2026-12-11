@@ -1,0 +1,11 @@
+{
+  "name": "dsh-phone-bridge",
+  "version": "0.1.0",
+  "description": "手机与电脑通过 Gitee 仓库互传任务与结果的 DSH 技能包",
+  "type": "module",
+  "main": "index.js",
+  "files": ["index.js", "cordis.patch.yml", "locale", "docs"],
+  "dsh": {
+    "bundle": true
+  }
+}
